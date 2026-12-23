@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Trilha Cebraspe | PC-TO + ANPD</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#inicio"><span class="brand-mark">T</span><span>trilha<span class="brand-light">cebraspe</span><small>PC-TO + ANPD</small></span></a>
+      <nav aria-label="Navegação principal">
+        <a class="nav-link active" href="#inicio">▦ <span>Painel</span></a>
+        <a class="nav-link" href="#questoes">◉ <span>Resolver questões</span></a>
+        <a class="nav-link" href="#revisao">↺ <span>Revisar erros</span><b id="reviewBadge">0</b></a>
+        <a class="nav-link" href="#provas">▤ <span>Provas antigas</span></a>
+        <a class="nav-link" href="#fontes">⌕ <span>Fontes e editais</span></a>
+      </nav>
+      <div class="side-note"><span class="live-dot"></span> Progresso separado por perfil neste navegador</div>
+    </aside>
+
+    <main>
+      <header class="topbar"><div><span class="eyebrow">SUA PREPARAÇÃO, EM UM SÓ LUGAR</span><h1>Bom estudo, <span id="currentUserName">Marsal</span><span class="accent">.</span></h1></div><div class="topbar-actions"><label class="profile-picker">Perfil<select id="userSelect" aria-label="Selecionar perfil"><option value="Marsal">Marsal</option><option value="Adrian">Adrian</option></select></label><button id="resetBtn" class="text-button" title="Apaga o progresso local deste perfil">Zerar meu progresso</button></div></header>
+      <section id="inicio" class="hero"><div><span class="pill">CICLO CONJUNTO · CEBRASPE</span><h2>Dois editais.<br><em>Uma trilha inteligente.</em></h2><p>Pratique conteúdos comuns e específicos da PC-TO e da ANPD, acompanhe seu ritmo e transforme erros em revisões.</p><a class="button primary" href="#questoes">Começar a resolver <span>→</span></a></div><div class="hero-art"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="hero-card"><span>QUESTÕES AUTORAIS</span><strong id="heroCount">0</strong><small>no formato certo / errado</small><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="float-tag">PC-TO <b>+</b> ANPD</div></div></section>
+
+      <section class="stats-grid" aria-label="Resumo de desempenho">
+        <article class="stat-card"><span class="stat-icon violet">◉</span><div><small>Questões respondidas</small><strong id="statAnswered">0</strong></div><span class="stat-caption">de <span id="statTotal">0</span> disponíveis</span></article>
+        <article class="stat-card"><span class="stat-icon green">✓</span><div><small>Taxa de acerto</small><strong id="statRate">0%</strong></div><span class="stat-caption">acertos acumulados</span></article>
+        <article class="stat-card"><span class="stat-icon amber">◷</span><div><small>Tempo de estudo</small><strong id="statTime">0 min</strong></div><span class="stat-caption">tempo nesta sessão</span></article>
+        <article class="stat-card"><span class="stat-icon rose">↺</span><div><small>Para revisar</small><strong id="statReview">0</strong></div><span class="stat-caption">questões erradas pendentes</span></article>
+      </section>
+
+      <section class="content-grid"><article class="panel performance-panel"><div class="section-head"><div><span class="eyebrow">ACOMPANHAMENTO</span><h3>Seu desempenho por matéria</h3></div><select id="chartExam" aria-label="Filtrar gráfico por edital"><option value="all">Todos os editais</option><option value="ANPD">ANPD · Dados e Regulação</option><option value="PCTO">PC-TO · Investigador</option></select></div><div id="chart" class="chart"></div><div class="chart-legend"><span><i class="legend-dot correct"></i>Acertos</span><span><i class="legend-dot wrong"></i>Erros</span><span><i class="legend-dot pending"></i>Ainda não respondidas</span></div></article>
+        <article class="panel balance-panel"><div class="section-head"><div><span class="eyebrow">VISÃO GERAL</span><h3>Balanço geral</h3></div></div><div class="donut-wrap"><div id="donut" class="donut"><div><strong id="donutRate">0%</strong><small>de acerto</small></div></div></div><div class="balance-lines"><div><span>Corretas</span><b id="balanceCorrect">0</b></div><div><span>Incorretas</span><b id="balanceWrong">0</b></div><div><span>Em branco</span><b id="balanceBlank">0</b></div></div><a href="#questoes" class="quiet-link">Continuar praticando <span>→</span></a></article></section>
+
+      <section id="questoes" class="panel question-panel"><div class="section-head question-heading"><div><span class="eyebrow">BANCO DE QUESTÕES</span><h3>Hora de praticar</h3><p class="muted">Itens autorais para treino. Escolha o edital, a matéria e a dificuldade.</p><p class="format-note">O banco inclui itens C/E e 400 novas questões PC-TO de múltipla escolha, com cinco alternativas. Use o filtro de formato para escolher o treino.</p></div><div class="timer-box"><span class="timer-dot"></span><span id="timer">00:00</span><small>nesta sessão</small></div></div>
+        <div class="filters"><label>Edital<select id="examFilter"><option value="all">Todos</option><option value="ANPD">ANPD · Dados e Regulação</option><option value="PCTO">PC-TO · Investigador</option><option value="AMBOS">Conteúdo comum</option></select></label><label>Matéria<select id="subjectFilter"><option value="all">Todas as matérias</option></select></label><label>Formato<select id="typeFilter"><option value="all">Todos</option><option value="ce">Certo/Errado</option><option value="mcq">Múltipla escolha</option></select></label><label>Dificuldade<select id="difficultyFilter"><option value="all">Todos os níveis</option><option value="basico">Básico</option><option value="intermediario">Intermediário</option><option value="avancado">Avançado</option></select></label><label>Fila<select id="queueFilter"><option value="all">Todas</option><option value="new">Não respondidas</option><option value="wrong">Erradas</option><option value="correct">Acertadas</option></select></label><button id="shuffleBtn" class="button secondary">↻ Nova sequência</button></div>
+        <div class="question-meta"><span id="questionPosition">Questão 0 de 0</span><span id="questionExam" class="tag">—</span><span id="questionSubject" class="tag subtle">—</span><span id="questionDifficulty" class="difficulty-tag">—</span><span id="questionType" class="tag type-tag">—</span><button id="bookmarkBtn" class="bookmark" aria-label="Marcar para revisão">☆</button></div>
+        <div id="questionCard" class="question-card"><div class="empty-state"><span>✦</span><h4>Seu próximo acerto começa aqui.</h4><p>Ajuste os filtros ou inicie uma sequência.</p><button id="startBtn" class="button primary">Iniciar questões</button></div></div>
+        <div id="answerArea" class="answer-area hidden"><div class="answer-buttons"><button data-answer="C" class="answer-btn true-btn"><span>C</span> Certo</button><button data-answer="E" class="answer-btn false-btn"><span>E</span> Errado</button><button id="skipBtn" class="skip-btn">Deixar em branco <kbd>espaço</kbd></button></div><div id="feedback" class="feedback hidden"></div><div class="question-controls"><button id="prevBtn" class="text-button">← Anterior</button><button id="nextBtn" class="button primary">Próxima questão →</button></div></div>
+      </section>
+
+      <section id="revisao" class="panel review-panel"><div class="section-head"><div><span class="eyebrow">REVISÃO INTELIGENTE</span><h3>Volte às que deram trabalho</h3><p class="muted">As questões erradas entram aqui automaticamente.</p></div><button id="reviewStart" class="button secondary">Praticar revisões →</button></div><div id="reviewList" class="review-list"><div class="empty-review">Nenhum erro pendente. Continue resolvendo para alimentar sua revisão.</div></div></section>
+
+      <section id="provas" class="panel sources-panel"><div class="section-head"><div><span class="eyebrow">CADERNOS GRATUITOS</span><h3>Pratique com provas anteriores</h3><p class="muted">Acesse cadernos e gabaritos CEBRASPE/CESPE e procure itens relacionados às matérias dos editais.</p></div></div>
+        <div class="exam-links-intro"><strong>Comece pelos acervos completos</strong><p>O índice oficial e o catálogo do PCI reúnem provas de diferentes anos e cargos. Use a busca por órgão, cargo ou assunto para localizar outras provas além da seleção abaixo.</p></div>
+        <div class="sources-grid">
+          <a href="https://cdn.cebraspe.org.br/concursos/_antigos/default.asp" target="_blank" rel="noreferrer"><span>ACERVO OFICIAL</span><strong>Arquivo de concursos encerrados · CEBRASPE</strong><small>Índice histórico de concursos e documentos disponíveis ↗</small></a>
+          <a href="https://www.pciconcursos.com.br/organizadoras/cebraspe" target="_blank" rel="noreferrer"><span>CATÁLOGO DE PROVAS</span><strong>PCI Concursos · provas CEBRASPE</strong><small>Pesquise provas e gabaritos por cargo, órgão e ano ↗</small></a>
+          <a href="https://www.pciconcursos.com.br/provas/download/agente-de-policia-policia-civil-ce-cebraspe-2024" target="_blank" rel="noreferrer"><span>CARREIRA POLICIAL · 2024</span><strong>PC-CE · Agente de Polícia</strong><small>Caderno e gabarito disponíveis no PCI ↗</small></a>
+          <a href="https://www.pciconcursos.com.br/provas/download/especialista-em-ciencia-de-dados-ministerio-da-economia-cebraspe-2020" target="_blank" rel="noreferrer"><span>DADOS · 2020</span><strong>Ministério da Economia · Especialista em Ciência de Dados</strong><small>Prova e gabarito definitivo no PCI ↗</small></a>
+          <a href="https://cdn.cebraspe.org.br/concursos/pc_al_21/arquivos/MATRIZ_600_PCAL_001.PDF" target="_blank" rel="noreferrer"><span>CARREIRA POLICIAL · 2021</span><strong>PC-AL · Agente de Polícia</strong><small>Caderno oficial CEBRASPE em PDF ↗</small></a>
+          <a href="https://www.pciconcursos.com.br/provas/analista-cvm-perfil-7-ciencia-de-dados-manha-abrangente/2" target="_blank" rel="noreferrer"><span>DADOS · CATÁLOGO PCI</span><strong>Ciência de Dados · Petrobras 2022 e outras</strong><small>Página de catálogo que lista provas CEBRASPE de dados; selecione a prova desejada ↗</small></a>
+          <a href="https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/" target="_blank" rel="noreferrer"><span>ARQUIVO OFICIAL · 2016</span><strong>SDS/PE · Polícia Civil</strong><small>Consulte os documentos oficiais do concurso e cadernos disponíveis ↗</small></a>
+        </div>
+        <p class="source-note">Os links de catálogo podem mostrar várias bancas e cargos; confira sempre que a organizadora indicada seja CEBRASPE/CESPE. A relação destacada é uma seleção inicial, não uma lista exaustiva. Os enunciados permanecem nos sites de origem; este projeto não os reproduz. Observe o gabarito definitivo e as atualizações legais ao estudar.</p>
+      </section>
+
+      <section id="fontes" class="panel sources-panel"><div class="section-head"><div><span class="eyebrow">TRANSPARÊNCIA</span><h3>Editais e referências</h3><p class="muted">Questões autorais. As fontes apontam para textos oficiais e cadernos gratuitos da Cebraspe.</p></div></div><div class="sources-grid"><a href="https://www.cebraspe.org.br/concursos/ANPD_26" target="_blank" rel="noreferrer"><span>EDITAL OFICIAL</span><strong>ANPD · Dados e Regulação</strong><small>Conteúdo programático e documentos do concurso ↗</small></a><a href="https://www.cebraspe.org.br/concursos/pc_to_26_oficial" target="_blank" rel="noreferrer"><span>EDITAL OFICIAL</span><strong>PC-TO · Oficial Investigador</strong><small>Conteúdo programático e documentos do concurso ↗</small></a><a href="https://www.pciconcursos.com.br/organizadoras/cebraspe" target="_blank" rel="noreferrer"><span>ACERVO GRATUITO</span><strong>PCI Concursos · Cebraspe</strong><small>Pesquise cadernos e gabaritos gratuitos da banca ↗</small></a><a href="https://www.pciconcursos.com.br/provas/download/agente-de-policia-policia-civil-ce-cebraspe-2024" target="_blank" rel="noreferrer"><span>PROVA ANTERIOR</span><strong>PC-CE · Agente de Polícia (2024)</strong><small>Caderno e gabarito disponíveis no PCI ↗</small></a><a href="https://www.pciconcursos.com.br/provas/download/especialista-em-ciencia-de-dados-ministerio-da-economia-cebraspe-2020" target="_blank" rel="noreferrer"><span>PROVA ANTERIOR</span><strong>Especialista em Ciência de Dados (2020)</strong><small>Caderno Cebraspe e gabarito definitivo no PCI ↗</small></a><a href="https://cdn.cebraspe.org.br/concursos/pc_al_21/arquivos/MATRIZ_600_PCAL_001.PDF" target="_blank" rel="noreferrer"><span>PROVA ANTERIOR</span><strong>PC-AL · Agente de Polícia (2021)</strong><small>Caderno oficial Cebraspe para consulta ↗</small></a></div><p class="source-note">Os cadernos anteriores são referências externas de estudo. Os itens dentro deste site foram redigidos para esta aplicação, com formulação e comentários próprios; não são transcrições de provas. Os links externos servem para abrir os PDFs e gabaritos gratuitos, sem exigir Qconcursos. Confira a legislação vigente e eventuais retificações dos editais.</p></section>
+      <footer>Feito para estudo focado. <span>Dados de desempenho ficam apenas neste navegador.</span></footer>
+    </main>
+  </div>
+  <script src="questions.js"></script><script src="questions-extra.js"></script><script src="questions-200.js"></script><script src="questions-360.js"></script><script src="questions-pcto-mcq-400.js"></script><script src="app.js"></script>
+</body>
+</html>
+
