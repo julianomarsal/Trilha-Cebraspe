@@ -61,7 +61,7 @@ window.QUESTIONS.push(...(() => {
    ['Medidas de posição','A mediana é menos sensível a valores extremos do que a média aritmética em muitas distribuições assimétricas.','A média aritmética nunca é afetada por valores extremos.','A média incorpora todos os valores e pode ser deslocada por observações extremas; a mediana usa a posição.'],
    ['Amostragem por conglomerados','Na amostragem por conglomerados, selecionam-se grupos da população e podem-se observar unidades dentro deles.','Na amostragem por conglomerados, cada indivíduo precisa ser selecionado independentemente em toda a população, sem grupos.','A seleção em estágios de grupos caracteriza o desenho por conglomerados.'],
    ['Tamanho da amostra','Maior amostra pode reduzir erro amostral sob condições comparáveis, mas não elimina viés sistemático de seleção ou medição.','Aumentar indefinidamente o tamanho da amostra elimina automaticamente erros de medição e viés de seleção.','A precisão aleatória e os vieses sistemáticos são problemas distintos.']
-  }
+   ]}
  ];
  let n=1301;const out=[];
  for(const g of groups){const c=src[g.src];for(const [topic,yes,no,comment] of g.items){for(const [statement,answer] of [[yes,'C'],[no,'E']])out.push({id:`q${n++}`,exam:g.exam,subject:g.subject,topic,statement,answer,comment,ref:c.ref,url:c.url,difficulty:'intermediario',type:'ce'});}}
