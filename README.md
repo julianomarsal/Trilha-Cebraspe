@@ -4,8 +4,8 @@ Site estático publicado no [GitHub Pages](https://julianomarsal.github.io/Trilh
 
 ## Conteúdo
 
-- 1.600 questões autorais, sem transcrição de questões oficiais.
-- 20 matérias dos editais, com 20 novas questões intermediárias em cada matéria.
+- 1.610 questões autorais, sem transcrição de questões oficiais.
+- 20 matérias dos editais, com 20 novas questões intermediárias em cada matéria, mais 10 itens autorais intermediários sobre tipos e conceitos de regulação.
 - Busca por matéria, assunto, enunciado e comentário.
 - Filtros por edital, matéria, formato, dificuldade e situação da questão.
 - Cronômetro com pausa e retomada, painel de desempenho e revisão de erros.
@@ -15,6 +15,7 @@ Site estático publicado no [GitHub Pages](https://julianomarsal.github.io/Trilh
 - `index.html`, `styles.css` e `app.js`: interface e comportamento.
 - `questions.js`, `questions-extra.js`, `questions-200.js`, `questions-360.js` e `questions-pcto-mcq-400.js`: banco anterior.
 - `questions-400.js` até `questions-400-d.js`: 400 itens autorais adicionados, com referências e comentários.
+- `questions-regulacao-aula01.js`: 10 itens autorais sobre tipos e conceitos de regulação, relacionados a Dados e Regulação da ANPD.
 - `.nojekyll`: publicação estática no Pages.
 
 As questões novas usam o formato Certo/Errado e estão etiquetadas como intermediárias. As referências levam aos editais e a fontes oficiais pertinentes; confira alterações legislativas e novos comunicados dos concursos ao estudar.
