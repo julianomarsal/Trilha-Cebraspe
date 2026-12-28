@@ -1,12 +1,25 @@
-# Pacote de publicação estática
+# Trilha Cebraspe | PC-TO + ANPD
 
-Esta pasta contém somente os arquivos necessários para servir o site estático.
+Site estático publicado no [GitHub Pages](https://julianomarsal.github.io/Trilha-Cebraspe/).
 
-## Publicação
+## Conteúdo
 
-Envie os arquivos desta pasta para a raiz de um repositório separado destinado ao site. Depois, nas configurações de Pages desse repositório, habilite a publicação pela branch `main`, pasta `/ (root)`. O GitHub fornecerá o endereço público; envie esse endereço ao Adrian, não um caminho `file:///C:/...`.
+- 1.600 questões autorais, sem transcrição de questões oficiais.
+- 20 matérias dos editais, com 20 novas questões intermediárias em cada matéria.
+- Busca por matéria, assunto, enunciado e comentário.
+- Filtros por edital, matéria, formato, dificuldade e situação da questão.
+- Cronômetro com pausa e retomada, painel de desempenho e revisão de erros.
 
-A publicação ainda não foi feita. Não há servidor ou armazenamento remoto de progresso: as respostas ficam no `localStorage` de cada navegador. Os perfis Marsal e Adrian são seletores locais sem autenticação e não sincronizam entre computadores. Qualquer visitante consegue abrir o site e escolher um perfil local; não use esse mecanismo para dados privados.
+## Arquivos publicados
 
-Antes de publicar, confira os editais e as referências legais, pois podem ser atualizados. As questões são autorais e não são cópias de provas oficiais.
+- `index.html`, `styles.css` e `app.js`: interface e comportamento.
+- `questions.js`, `questions-extra.js`, `questions-200.js`, `questions-360.js` e `questions-pcto-mcq-400.js`: banco anterior.
+- `questions-400.js` até `questions-400-d.js`: 400 itens autorais adicionados, com referências e comentários.
+- `.nojekyll`: publicação estática no Pages.
+
+As questões novas usam o formato Certo/Errado e estão etiquetadas como intermediárias. As referências levam aos editais e a fontes oficiais pertinentes; confira alterações legislativas e novos comunicados dos concursos ao estudar.
+
+## Progresso e perfis
+
+Não há servidor ou armazenamento remoto de progresso: as respostas ficam no `localStorage` de cada navegador. Marsal e Adrian são perfis locais sem autenticação e não sincronizam entre computadores. Qualquer visitante consegue abrir o site e escolher um perfil; não use esse mecanismo para dados privados.
 
