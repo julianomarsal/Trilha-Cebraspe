@@ -61,7 +61,7 @@ window.QUESTIONS.push(...(() => {
    ['Incidente de segurança','Incidentes que possam acarretar risco ou dano relevante podem exigir comunicação à ANPD e aos titulares nos termos regulamentares.','Todo incidente técnico, independentemente de risco ou impacto, tem a mesma obrigação automática de comunicação pública.','A obrigação depende dos critérios legais e regulamentares; risco e dano relevante são elementos considerados.'],
    ['Transferência internacional','A transferência internacional deve estar amparada em hipótese legal e mecanismo válido previsto na LGPD e na regulamentação da ANPD.','A localização do servidor fora do país torna lícita qualquer transferência sem mecanismo ou hipótese legal.','A Resolução CD/ANPD nº 19/2024 disciplina mecanismos; hospedagem no exterior não dispensa requisitos.'],
    ['Proteção infantil digital','A Lei nº 15.211/2025 aplica-se a produtos e serviços de tecnologia direcionados a crianças e adolescentes no País ou de acesso provável por eles, conforme seu texto.','A Lei nº 15.211/2025 se aplica apenas a empresas sediadas no Brasil e a serviços exclusivamente infantis.','O alcance legal considera direcionamento ou acesso provável no País e não depende exclusivamente da sede do fornecedor.']
-  }
+   ]}
  ];
  let n=1401;const out=[];for(const g of groups){const c=src[g.src];for(const [topic,yes,no,comment] of g.items){for(const [statement,answer] of [[yes,'C'],[no,'E']])out.push({id:`q${n++}`,exam:g.exam,subject:g.subject,topic,statement,answer,comment,ref:c.ref,url:c.url,difficulty:'intermediario',type:'ce'});}}return out;
 })());
